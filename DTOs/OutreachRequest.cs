@@ -1,0 +1,1 @@
+public record OutreachRequest (string RemoteId, string Name, string ServiceType);
